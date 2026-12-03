@@ -100,7 +100,7 @@
       "status": "captured"
     },
     "lugh": {
-      "captured_at": "2026-12-01T22:46:49+00:00",
+      "captured_at": "2026-12-03T03:56:23+00:00",
       "covariance_available": true,
       "covariance_dimension": 6,
       "covariance_epoch_jd": "2460542.5",
@@ -109,7 +109,7 @@
       "raw_path": "data/jpl/neighbours/sbdb/latest/lugh.json",
       "refresh_status": "CAPTURED_CURRENT",
       "requested_name": "Lugh",
-      "sha256": "29e68946cdee0238a9a38f146289f2f26423d96777ad16613b3ab7ecdf3b1454",
+      "sha256": "bdb7248d49e9bda4b21754bcc9d2277563fb8cfbfd7083c6408a2de7def0d6fc",
       "signature_version": "1.3",
       "source_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=Lugh&phys-par=1&ca-data=1&ca-time=both&ca-tunc=both&ca-unc=1&cov=mat&full-prec=1",
       "status": "captured"
