@@ -97,10 +97,10 @@
   "table3_vs_2x_position_delta_au": 1.68349672456328e-11,
   "table3_vs_2x_velocity_delta_au_per_day": 7.835765004770262e-11,
   "source_hashes": {
-    "coarse_1h": "8f6cde0f285630dd8765b0c5547e45af6ee08e6a2d3ce864621018b860557421",
-    "refine_5m": "1a2239bfcb357800c4e8ee58b5541d8b686ad27e0efc7759f316424cb175b427",
-    "refine_30s": "d76355e43f20bd5fd69c45cf4a96ba805ec6000dababb70fd39a53359d9e6ea1",
-    "uncertainty_2x": "f7fc72e83466bb404442db2256bc1070015063066267d4798f6dcd1382f84158"
+    "coarse_1h": "8a99d8518049a52d7a37f4d02ca090b4d9d9a8cc05f111dfa5e2c9fa183807c7",
+    "refine_5m": "221dd2d43a95a0e3c96855b154a9cbef8162572dfa4b8ccf5240b394c1b91fe3",
+    "refine_30s": "024b41a9837f25204ee26eef987ec96b2007674d65959c7660ffd5971bee8043",
+    "uncertainty_2x": "1f61ee72f71bcc491ff53c618a513b093270fd614c80e80c410e642dd79e86de"
   },
   "claim_boundary": "This is a nominal no-intervention source baseline and formal component-uncertainty cross-check. It is not an impact probability, B-plane/keyhole analysis, intervention recommendation, capture state, or safety certification."
 }
