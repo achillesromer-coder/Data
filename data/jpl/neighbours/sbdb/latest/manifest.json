@@ -175,16 +175,16 @@
       "status": "captured"
     },
     "pocahontas": {
-      "captured_at": "2026-12-12T19:45:51+00:00",
+      "captured_at": "2026-12-20T10:13:44+00:00",
       "covariance_available": true,
       "covariance_dimension": 6,
-      "covariance_epoch_jd": "2458167.5",
+      "covariance_epoch_jd": "2458268.5",
       "last_refresh_error": null,
       "orbit_invariant_status": "PASS",
       "raw_path": "data/jpl/neighbours/sbdb/latest/pocahontas.json",
       "refresh_status": "CAPTURED_CURRENT",
       "requested_name": "Pocahontas",
-      "sha256": "dbed34ee180c2c33de6a83b6d417df3771f18d48d2971b1e315966f0c7f9432d",
+      "sha256": "f63c2d8c03b53ad88f3718846e65c8365da14a41d09282c90c9aa265c9e2ed85",
       "signature_version": "1.3",
       "source_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=Pocahontas&phys-par=1&ca-data=1&ca-time=both&ca-tunc=both&ca-unc=1&cov=mat&full-prec=1",
       "status": "captured"
