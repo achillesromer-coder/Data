@@ -10,16 +10,16 @@
   ],
   "objects": {
     "anteros": {
-      "captured_at": "2026-12-16T15:27:15+00:00",
+      "captured_at": "2026-12-21T11:56:25+00:00",
       "covariance_available": true,
       "covariance_dimension": 6,
-      "covariance_epoch_jd": "2458503.5",
+      "covariance_epoch_jd": "2458519.5",
       "last_refresh_error": null,
       "orbit_invariant_status": "PASS",
       "raw_path": "data/jpl/sbdb/latest/anteros.json",
       "refresh_status": "CAPTURED_CURRENT",
       "requested_name": "Anteros",
-      "sha256": "213b9472e76524d5ee3aec8872e55b4355f25a58e8256b12bf2c7961f6412bd5",
+      "sha256": "a8c9be509163cf739f211fed7213826df8298d0b3584c3308ec975a959952fd0",
       "signature_version": "1.3",
       "source_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=Anteros&phys-par=1&ca-data=1&ca-time=both&ca-tunc=both&ca-unc=1&cov=mat&full-prec=1",
       "status": "captured"
