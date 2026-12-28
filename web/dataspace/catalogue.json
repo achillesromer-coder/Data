@@ -1,0 +1,142 @@
+{
+  "schema": "romer.dataspace.public-directory.v1",
+  "evidence": "REFERENCE_ONLY",
+  "revision": "2026-12-29",
+  "provenance": {
+    "repository": "achillesromer-coder/Data",
+    "source_branch": "main",
+    "note": "Source links identify original implementations. These files are not live node telemetry, approved mission data or authoritative CGX state."
+  },
+  "workspaces": [
+    {
+      "id": "W1",
+      "slug": "/w1/data",
+      "name": "Deposit Analysis",
+      "owner": "IDA",
+      "source_path": "W1; IDA",
+      "blob_sha": "2abf0083e7d1269b3f79c37796d70ac8e5ad6ced",
+      "inputs": [
+        "JPL source observations",
+        "W6 assets",
+        "W3 field assumptions"
+      ],
+      "outputs": [
+        "source-backed deposit assessment",
+        "W2/W4 handoff candidate"
+      ]
+    },
+    {
+      "id": "W2",
+      "slug": "/w2/data",
+      "name": "GEO Operations",
+      "owner": "GOS",
+      "source_path": "W2; GOS",
+      "blob_sha": "dcd828fe120deb7d060f053da66ac6a103ddde3b",
+      "inputs": [
+        "W1 deposit candidate",
+        "W3 field configuration",
+        "W5 mission timing"
+      ],
+      "outputs": [
+        "reviewable capture/hold envelope"
+      ]
+    },
+    {
+      "id": "W3",
+      "slug": "/w3/data",
+      "name": "RFS / EMFF Model",
+      "owner": "RMS",
+      "source_path": "W3; RMS",
+      "blob_sha": "20da7ec47563bc0a2d03e97d051d30940d8dfd92",
+      "inputs": [
+        "field source and instrumentation assumptions"
+      ],
+      "outputs": [
+        "bounded field configuration candidate for W1/W2/W4"
+      ]
+    },
+    {
+      "id": "W4",
+      "slug": "/w4/data",
+      "name": "Supply Chain",
+      "owner": "SCS",
+      "source_path": "W4; SCS",
+      "blob_sha": "5f2abce5cd6ac83e817e0215800e61ab46616dbe",
+      "inputs": [
+        "W1 deposit",
+        "W5 windows",
+        "W6 assets"
+      ],
+      "outputs": [
+        "reviewable logistics scenario"
+      ]
+    },
+    {
+      "id": "W5",
+      "slug": "/w5/data",
+      "name": "Mission Operations",
+      "owner": "MOP",
+      "source_path": "W5; MOP",
+      "blob_sha": "89a6e40193bd677a7e8f1d336c42198b17ddd1e0",
+      "inputs": [
+        "W6 asset catalogue",
+        "W3 constraints",
+        "W1 targets"
+      ],
+      "outputs": [
+        "bounded mission scenario and Child_Run_ID mapping"
+      ]
+    },
+    {
+      "id": "W6",
+      "slug": "/w6/data",
+      "name": "Asset Library",
+      "owner": "PAL",
+      "source_path": "W6; PAL",
+      "blob_sha": "fa7d6829e478da4d4e3d4b47b21c67ec17fdcfbd",
+      "inputs": [
+        "approved source manifests",
+        "permitted publisher datasets"
+      ],
+      "outputs": [
+        "publication candidate and controlled cross-workspace records"
+      ]
+    }
+  ],
+  "public_sources": [
+    {
+      "id": "jpl",
+      "name": "JPL public source pipeline",
+      "path": "data/jpl/",
+      "role": "source-normalisation",
+      "publication": "Source-linked repository data; not mission feasibility."
+    },
+    {
+      "id": "mpl",
+      "name": "Römer MPL pre-release",
+      "url": "https://github.com/achillesromer-coder/Romer-MPL",
+      "role": "screening",
+      "publication": "Pre-release heuristic; not regulatory acceptance."
+    },
+    {
+      "id": "unispace",
+      "name": "UniSpace product review",
+      "url": "https://github.com/NCNBOUWER/UniSpace",
+      "role": "product",
+      "publication": "Pre-alpha reference; host acceptance separately required."
+    },
+    {
+      "id": "lightspeed",
+      "name": "LightSpeed operator toolkit",
+      "url": "https://github.com/achillesromer-coder/LightSpeed",
+      "role": "private-transport-contracts",
+      "publication": "Do not expose local runtime or private API."
+    }
+  ],
+  "gates": {
+    "private_assets": "https://github.com/achillesromer-coder/LightSpeed/issues/158",
+    "native_exchange": "https://github.com/achillesromer-coder/LightSpeed/issues/161",
+    "public_writes": "DISABLED",
+    "remote_runtime": "NOT VERIFIED"
+  }
+}
