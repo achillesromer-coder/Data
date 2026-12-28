@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Römer DataSpace | Source-linked workspaces</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#08111e;color:#e7eff6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#103f51 0%,transparent 35%),#08111e}
+main{max-width:1180px;margin:auto;padding:32px 20px 80px}h1{font-size:clamp(2rem,5vw,4rem);margin:0 0 10px;letter-spacing:-.04em}h2{font-size:1.45rem}
+header p{max-width:800px;color:#b3c6d3}nav{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 25px}
+a{color:#8ce7e4}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #ffd586;outline-offset:3px}
+.controls,.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.panel,.card{border:1px solid #345163;background:#0c1b2bde;border-radius:16px;padding:20px}
+.card{display:flex;flex-direction:column;gap:8px}.card h3{margin:0;font-size:1.25rem}.card p{margin:0;color:#b8cad7}
+label{display:block;font-weight:600;margin:6px 0}input,select,textarea{background:#081522;border:1px solid #476579;border-radius:9px;color:#f5fbff;padding:10px;width:100%;font:inherit}textarea{min-height:105px}
+button,.action{background:#143e50;color:#fff;border:1px solid #528a9b;padding:10px 14px;border-radius:9px;cursor:pointer;font:inherit}
+button:hover,.action:hover{background:#21596d}.subtle{color:#a6becb;font-size:.87rem}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tag{font-size:.78rem;color:#cde2eb;border:1px solid #557787;padding:2px 8px;border-radius:100px}
+footer{padding:26px 0;color:#96b2c1;font-size:.88rem}
+</style></head><body><main>
+<header><div class="tag" style="display:inline-block;margin-bottom:12px">RÖMER INDUSTRIES · PUBLIC REFERENCE</div>
+<h1>DataSpace</h1><p>Explore the six original Römer workspaces, their source code, declared inputs and review handoffs. This directory links traditional sources with the planned CGX data fabric. It does not represent an authenticated node or autonomous execution.</p></header>
+<nav aria-label="DataSpace links"><a href="https://romer.industries">Römer home</a><a href="https://github.com/achillesromer-coder/Data">Original Data repository</a><a href="https://github.com/NCNBOUWER/UniSpace">UniSpace</a><a href="https://github.com/achillesromer-coder/LightSpeed">LightSpeed</a></nav>
+<section class="controls" aria-label="Directory controls"><div class="panel"><label for="search">Find a workspace</label><input id="search" placeholder="e.g. assets, field, W3" autocomplete="off"></div>
+<div class="panel"><label for="mode">Show</label><select id="mode"><option value="all">All workspaces</option><option value="sources">Source-led (W1, W6)</option><option value="operations">Operations (W2–W5)</option></select></div>
+<div class="panel"><label>Public reference status</label><p id="status" role="status" aria-live="polite">Loading source catalogue…</p><button id="refresh">Refresh source references</button></div></section>
+<h2>Original workspaces</h2><div class="cards" id="cards" aria-live="polite"></div>
+<section class="controls" style="margin-top:24px"><div class="panel"><h2>Source-to-result path</h2><p>Traditional file, authorised Git source, publisher dataset or approved Drive/Sheets revision → FileSpace preserved original → DataSpace typed record and provenance → specialist workspace → owner review → same-identity writer → independent DBR readback.</p><p class="subtle">Access checks and permissions remain with authenticated owner systems. Rendering a result is not proof of native execution.</p></div>
+<div class="panel"><h2>Prepare a workflow request</h2><label for="workspace">Owning workspace</label><select id="workspace"></select><label for="request">Scope and expected evidence</label><textarea id="request" placeholder="Describe one bounded source-backed request. Do not include credentials or protected data."></textarea>
+<div class="row"><button id="download">Export review request (JSON)</button></div><p class="subtle">Exports to your device only. No message is transmitted and no job is queued. Submit through an authenticated LightSpeed GO owner session, after verifying rights and scope.</p></div></section>
+<footer><p>Reference mode only. No live heartbeat, runtime write, physical qualification, mission authorization, financial service or private catalogue is exposed. Public data can be reviewed; operational decisions require independent evidence and permissions.</p></footer>
+</main><script>
+(()=>{'use strict';
+const fallback=[
+['W1','Deposit Analysis','W1; IDA','Source capture, deposit and resource modelling.'],
+['W2','GEO Operations','W2; GOS','Reviewable Luke II capture and holding envelope.'],
+['W3','RFS / EMFF Model','W3; RMS','Field configuration and model evidence.'],
+['W4','Supply Chain','W4; SCS','Logistics and orbital scenario review.'],
+['W5','Mission Operations','W5; MOP','Mission composition and dependency mapping.'],
+['W6','Asset Library','W6; PAL','Source and asset registry with controlled publication.']
+].map(([id,name,path,description])=>({id,name,source_path:path,outputs:[description],inputs:[],slug:'/w'+id.slice(1)+'/data'}));
+const repo='https://github.com/achillesromer-coder/Data/blob/main/';
+let workspaces=fallback;
+const $=id=>document.getElementById(id);
+const sourceLink=path=>repo+path.split('/').map(encodeURIComponent).join('/');
+const make=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
+function render(){
+const query=$('search').value.trim().toLowerCase(),mode=$('mode').value;
+const list=workspaces.filter(w=>(mode==='all'||(mode==='sources'?['W1','W6'].includes(w.id):!['W1','W6'].includes(w.id)))&&[w.id,w.name,w.source_path,...(w.inputs||[]),...(w.outputs||[])].join(' ').toLowerCase().includes(query));
+$('cards').replaceChildren();
+for(const w of list){const c=make('article',null,'card');c.append(make('span',w.id,'tag'),make('h3',w.name),make('p',w.outputs?.join(' · ')||'Source-linked review'));
+const detail=make('p','Inputs: '+(w.inputs?.join(' · ')||'See original source'),'subtle');c.append(detail);
+const a=make('a','Open original source');a.href=sourceLink(w.source_path);a.target='_blank';a.rel='noopener noreferrer';c.append(a);
+const b=make('a','Existing Römer page: '+w.slug,'subtle');b.href='https://romer.industries'+w.slug;c.append(b);$('cards').append(c)}
+if(!list.length)$('cards').append(make('p','No matching workspace.'));
+$('workspace').replaceChildren(...workspaces.map(w=>{const o=make('option',w.id+' — '+w.name);o.value=w.id;return o}))}
+async function refresh(){
+$('status').textContent='Checking published reference…';
+try{const response=await fetch('./catalogue.json',{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);
+const json=await response.json();if(json.schema!=='romer.dataspace.public-directory.v1'||!Array.isArray(json.workspaces)||json.workspaces.length!==6)throw Error('Schema mismatch');
+workspaces=json.workspaces;$('status').textContent='Source catalogue loaded · '+json.revision+' · reference only';
+}catch(e){workspaces=fallback;$('status').textContent='Local fallback shown — live catalogue unavailable ('+e.message+').';}
+render()}
+$('refresh').addEventListener('click',refresh);$('search').addEventListener('input',render);$('mode').addEventListener('change',render);
+$('download').addEventListener('click',()=>{
+const w=$('workspace').value,scope=$('request').value.trim();if(!scope){$('request').focus();return}
+const req={schema:'romer.workflow.review-request.v1',authority:'NONE',status:'LOCAL_DRAFT_NOT_SENT',workspace:w,scope,source_references:[],required_receipt:'owner-reviewed-DBR',created_utc:new Date().toISOString()};
+const blob=new Blob([JSON.stringify(req,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='romer-'+w.toLowerCase()+'-review-request.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)});
+refresh();
+})();
+</script></body></html>
