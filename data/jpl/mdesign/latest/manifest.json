@@ -1,6 +1,6 @@
 {
   "adaptive_policy": "Mode-Q first. Run Mode-M only for bodies with stale/mismatched md_orbit_id, no current-window options, or a later mission-design question requiring a fresh launch/TOF grid.",
-  "captured_at": "2026-12-30T11:58:10+00:00",
+  "captured_at": "2026-12-31T12:26:28+00:00",
   "claim_boundary": "Mission-design source capture and screening only; no final target ranking or mission feasibility claim.",
   "endpoint": "https://ssd-api.jpl.nasa.gov/mdesign.api",
   "errors": [],
@@ -92,7 +92,7 @@
   },
   "report_receipt": {
     "path": "data/jpl/mdesign/latest/report.json",
-    "sha256": "6388e3bdf60a59c286fe9b887e8c8069326dc985cf926abe3229f704de426291"
+    "sha256": "99c755548fc8a1e092d066473a936b959c651088c067a3f60ec8ecdf443e499c"
   },
   "schema": "romer.jpl.mdesign.priority-mode-q.v0.1"
 }
