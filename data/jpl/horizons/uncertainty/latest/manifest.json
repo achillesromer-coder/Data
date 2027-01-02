@@ -10,16 +10,16 @@
   ],
   "objects": {
     "anteros": {
-      "captured_at": "2027-01-01T12:55:12+00:00",
+      "captured_at": "2027-01-02T11:34:37+00:00",
       "designation": "1943",
       "formal_uncertainty_sigma": 1,
       "header_probe": [
         "JDTDB             Calendar Date (TDB),                      X,                      Y,                      Z,                     VX,                     VY,                     VZ,             X_s,             Y_s,             Z_s,            VX_s,            VY_s,            VZ_s,"
       ],
       "linked_nominal_payload_sha256": [
-        "f426f4f1c041d3d3769e816da22b4a7487676dfb4d2ee980f925b1ad267e06ee",
-        "f426f4f1c041d3d3769e816da22b4a7487676dfb4d2ee980f925b1ad267e06ee",
-        "f426f4f1c041d3d3769e816da22b4a7487676dfb4d2ee980f925b1ad267e06ee"
+        "eeabddb1bd4314e1850d91f172de9960ff3cf2f00ca754e9501a737fe7294142",
+        "eeabddb1bd4314e1850d91f172de9960ff3cf2f00ca754e9501a737fe7294142",
+        "eeabddb1bd4314e1850d91f172de9960ff3cf2f00ca754e9501a737fe7294142"
       ],
       "linked_windows": [
         "August 2028",
@@ -34,22 +34,22 @@
       ],
       "requested_name": "Anteros",
       "row_count": 3,
-      "sha256": "2415a6fa70a2fe712e693a5f50387269ac0acc145be75da5aa245604d02bd5f2",
+      "sha256": "30e40f31889ae7912239445624d64a2c68ec93e06b8eced88f0899406fa64d6d",
       "source_vector_table": "2x",
       "status": "captured_raw_uncertainty",
       "uncertainty_coordinate_system": "XYZ"
     },
     "apollo": {
-      "captured_at": "2027-01-01T12:55:14+00:00",
+      "captured_at": "2027-01-02T11:34:39+00:00",
       "designation": "1862",
       "formal_uncertainty_sigma": 1,
       "header_probe": [
         "JDTDB             Calendar Date (TDB),                      X,                      Y,                      Z,                     VX,                     VY,                     VZ,             X_s,             Y_s,             Z_s,            VX_s,            VY_s,            VZ_s,"
       ],
       "linked_nominal_payload_sha256": [
-        "5e22180a772b34455b77173aea4c98ebd9dd27a77acf6cff60193974b2110e2c",
-        "5e22180a772b34455b77173aea4c98ebd9dd27a77acf6cff60193974b2110e2c",
-        "5e22180a772b34455b77173aea4c98ebd9dd27a77acf6cff60193974b2110e2c"
+        "c964742d5fad1a99ce63c3f11447cf613c39bfc10ddc3e997d7ad572cbe20546",
+        "c964742d5fad1a99ce63c3f11447cf613c39bfc10ddc3e997d7ad572cbe20546",
+        "c964742d5fad1a99ce63c3f11447cf613c39bfc10ddc3e997d7ad572cbe20546"
       ],
       "linked_windows": [
         "August 2028",
@@ -64,22 +64,22 @@
       ],
       "requested_name": "Apollo",
       "row_count": 3,
-      "sha256": "99f6259c007a142d84948b00e5fa8cfa3268a9a866833137a10167c286891bf3",
+      "sha256": "ddc8a9ccda152b4e3fee8116003c9055248c911d4543e86891d9bca261194067",
       "source_vector_table": "2x",
       "status": "captured_raw_uncertainty",
       "uncertainty_coordinate_system": "XYZ"
     },
     "apophis": {
-      "captured_at": "2027-01-01T12:55:05+00:00",
+      "captured_at": "2027-01-02T11:34:30+00:00",
       "designation": "99942",
       "formal_uncertainty_sigma": 1,
       "header_probe": [
         "JDTDB             Calendar Date (TDB),                      X,                      Y,                      Z,                     VX,                     VY,                     VZ,             X_s,             Y_s,             Z_s,            VX_s,            VY_s,            VZ_s,"
       ],
       "linked_nominal_payload_sha256": [
-        "1ac991d163fd8db6ddee8ef78ce9fb91503e046fc9b6bdebbd271393918f5e69",
-        "1ac991d163fd8db6ddee8ef78ce9fb91503e046fc9b6bdebbd271393918f5e69",
-        "1ac991d163fd8db6ddee8ef78ce9fb91503e046fc9b6bdebbd271393918f5e69"
+        "e502aa24cdf56f264a0db1bfe48feb20681044dbcc8246a585abd4f3e4c83c3b",
+        "e502aa24cdf56f264a0db1bfe48feb20681044dbcc8246a585abd4f3e4c83c3b",
+        "e502aa24cdf56f264a0db1bfe48feb20681044dbcc8246a585abd4f3e4c83c3b"
       ],
       "linked_windows": [
         "August 2028",
@@ -94,22 +94,22 @@
       ],
       "requested_name": "Apophis",
       "row_count": 3,
-      "sha256": "f7451afb02c6621fa58a306c9ae0220b64a73de69911c78a07694c478242476f",
+      "sha256": "d0dfb9a01a4cb668504d296f51b877326983621da1f450afd23f4c67c7174487",
       "source_vector_table": "2x",
       "status": "captured_raw_uncertainty",
       "uncertainty_coordinate_system": "XYZ"
     },
     "castalia": {
-      "captured_at": "2027-01-01T12:55:07+00:00",
+      "captured_at": "2027-01-02T11:34:32+00:00",
       "designation": "4769",
       "formal_uncertainty_sigma": 1,
       "header_probe": [
         "JDTDB             Calendar Date (TDB),                      X,                      Y,                      Z,                     VX,                     VY,                     VZ,             X_s,             Y_s,             Z_s,            VX_s,            VY_s,            VZ_s,"
       ],
       "linked_nominal_payload_sha256": [
-        "6f21bebfc7d986431f0f7af388e0ab0caf672afdc69de02354cac4e69d1ebd12",
-        "6f21bebfc7d986431f0f7af388e0ab0caf672afdc69de02354cac4e69d1ebd12",
-        "6f21bebfc7d986431f0f7af388e0ab0caf672afdc69de02354cac4e69d1ebd12"
+        "c49c94c14dbac3fb03db47ddaecb9cc75f4bab96bf862e12a38de4a4c95c0789",
+        "c49c94c14dbac3fb03db47ddaecb9cc75f4bab96bf862e12a38de4a4c95c0789",
+        "c49c94c14dbac3fb03db47ddaecb9cc75f4bab96bf862e12a38de4a4c95c0789"
       ],
       "linked_windows": [
         "August 2028",
@@ -124,22 +124,22 @@
       ],
       "requested_name": "Castalia",
       "row_count": 3,
-      "sha256": "723c75071a2e1f5178f02ad9c7f50637a84b214162acb62586fdd79d283546e4",
+      "sha256": "d1b49bd21ae480487b2cef0a7528bc0e3f6046c4c4d8dc15bf915d424a505ca5",
       "source_vector_table": "2x",
       "status": "captured_raw_uncertainty",
       "uncertainty_coordinate_system": "XYZ"
     },
     "eros": {
-      "captured_at": "2027-01-01T12:55:16+00:00",
+      "captured_at": "2027-01-02T11:34:41+00:00",
       "designation": "433",
       "formal_uncertainty_sigma": 1,
       "header_probe": [
         "JDTDB             Calendar Date (TDB),                      X,                      Y,                      Z,                     VX,                     VY,                     VZ,             X_s,             Y_s,             Z_s,            VX_s,            VY_s,            VZ_s,"
       ],
       "linked_nominal_payload_sha256": [
-        "675a84c48bc25b82e74b50a474acbe4d9d5ea9a1bd5b8775ee565b49bf46a052",
-        "675a84c48bc25b82e74b50a474acbe4d9d5ea9a1bd5b8775ee565b49bf46a052",
-        "675a84c48bc25b82e74b50a474acbe4d9d5ea9a1bd5b8775ee565b49bf46a052"
+        "273a22b40ce8a8bd5ff7e1f7cf921f3082c9689bca2202e3726916132017c71c",
+        "273a22b40ce8a8bd5ff7e1f7cf921f3082c9689bca2202e3726916132017c71c",
+        "273a22b40ce8a8bd5ff7e1f7cf921f3082c9689bca2202e3726916132017c71c"
       ],
       "linked_windows": [
         "August 2028",
@@ -154,22 +154,22 @@
       ],
       "requested_name": "Eros",
       "row_count": 3,
-      "sha256": "1113e5e705412601843ba93ddd3ce6f951874488066fe0e4240c89be580466b4",
+      "sha256": "761c6fb0450932f29c64fea7c5d1d570a1bcd65a2964ccb160ee9c4d8998b708",
       "source_vector_table": "2x",
       "status": "captured_raw_uncertainty",
       "uncertainty_coordinate_system": "XYZ"
     },
     "toutatis": {
-      "captured_at": "2027-01-01T12:55:09+00:00",
+      "captured_at": "2027-01-02T11:34:35+00:00",
       "designation": "4179",
       "formal_uncertainty_sigma": 1,
       "header_probe": [
         "JDTDB             Calendar Date (TDB),                      X,                      Y,                      Z,                     VX,                     VY,                     VZ,             X_s,             Y_s,             Z_s,            VX_s,            VY_s,            VZ_s,"
       ],
       "linked_nominal_payload_sha256": [
-        "436456ab3e5d5d035280a64afc12a15fb4da6ff42091f9998dae250abab9b892",
-        "436456ab3e5d5d035280a64afc12a15fb4da6ff42091f9998dae250abab9b892",
-        "436456ab3e5d5d035280a64afc12a15fb4da6ff42091f9998dae250abab9b892"
+        "2ac6d2d0dba3d123c12eb28f69ef118b5fd31d1755e6df2cd036b322ef43d9c8",
+        "2ac6d2d0dba3d123c12eb28f69ef118b5fd31d1755e6df2cd036b322ef43d9c8",
+        "2ac6d2d0dba3d123c12eb28f69ef118b5fd31d1755e6df2cd036b322ef43d9c8"
       ],
       "linked_windows": [
         "August 2028",
@@ -184,7 +184,7 @@
       ],
       "requested_name": "Toutatis",
       "row_count": 3,
-      "sha256": "8cfd85faca8fc75ccefa92bde6c699af7b800514e11ccba805e32f6d56f788c2",
+      "sha256": "4da7b3bab6d34fa0556825be0961b40f66912aee5788c75e1314343e15a66a76",
       "source_vector_table": "2x",
       "status": "captured_raw_uncertainty",
       "uncertainty_coordinate_system": "XYZ"

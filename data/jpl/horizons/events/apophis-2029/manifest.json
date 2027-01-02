@@ -22,8 +22,8 @@
       "table": "2x"
     }
   ],
-  "captured_at": "2027-01-01T12:55:18+00:00",
-  "event_sha256": "c5d481bba68088f39d39c21df4c2c89fff007138f7dbc22184ffc540be1924f7",
+  "captured_at": "2027-01-02T11:34:43+00:00",
+  "event_sha256": "9d02408fd6000655ae6061f50612265f7a32edc22db73feb9d780a6808ea4c9b",
   "guardrails": [
     "No intervention is applied.",
     "Range minima are source-sampled/refined nominal geometry, not impact probabilities.",
@@ -35,19 +35,19 @@
   "source_receipts": [
     {
       "raw_path": "data/jpl/horizons/events/apophis-2029/coarse_1h.json",
-      "sha256": "da6e27d16a6692dbff3446791a5736b367fb97efc7a443a4128ff5cbd273cb47"
+      "sha256": "e10c6b1c7c36db58e43428da78da3f238f9b29c578c6b9462b3fce8eb3b605a5"
     },
     {
       "raw_path": "data/jpl/horizons/events/apophis-2029/refine_5m.json",
-      "sha256": "721ead0210b095e0b4114eeff8ca027dde75ac7feec32a4ab137752142f44cf5"
+      "sha256": "7320bfaf4ff1b2de8b34dbbcbecec47d5121cf03ed90f7db8a25848d900ca09a"
     },
     {
       "raw_path": "data/jpl/horizons/events/apophis-2029/refine_30s.json",
-      "sha256": "f9faeec0171f9e3f4f6fe9c03cf98c3798f8adc3ab80cb7344b97bd170e0b97e"
+      "sha256": "4790f9cae427cfb50314fcb348fdf0aae36ef0b332e49e0984babe4f4061c47f"
     },
     {
       "raw_path": "data/jpl/horizons/events/apophis-2029/uncertainty_2x.json",
-      "sha256": "67198c201cb06553c13abaae9ae86e95acc40ff7832580a924a9ab842f7807f0"
+      "sha256": "c8694ec8daf33c282103b7f2c5a98be18e9dc64b308cd3959ab216c329998a46"
     },
     {
       "raw_path": "data/jpl/sbdb/latest/apophis.json",

@@ -25,16 +25,16 @@
       "status": "captured"
     },
     "cerberus": {
-      "captured_at": "2026-12-27T11:14:12+00:00",
+      "captured_at": "2027-01-02T11:35:06+00:00",
       "covariance_available": true,
       "covariance_dimension": 7,
-      "covariance_epoch_jd": "2458778.5",
+      "covariance_epoch_jd": "2458791.5",
       "last_refresh_error": null,
       "orbit_invariant_status": "PASS",
       "raw_path": "data/jpl/neighbours/sbdb/latest/cerberus.json",
       "refresh_status": "CAPTURED_CURRENT",
       "requested_name": "Cerberus",
-      "sha256": "aaac24dab34a37bc8116d0078c708ef91f42416824f9c938b69e26e88c70b83b",
+      "sha256": "702243a6232852d0c03e6d23640e66e38cec24b8477c71c9297937564844dfa2",
       "signature_version": "1.3",
       "source_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=Cerberus&phys-par=1&ca-data=1&ca-time=both&ca-tunc=both&ca-unc=1&cov=mat&full-prec=1",
       "status": "captured"
@@ -130,16 +130,16 @@
       "status": "captured"
     },
     "mithra": {
-      "captured_at": "2026-12-27T11:14:19+00:00",
+      "captured_at": "2027-01-02T11:35:13+00:00",
       "covariance_available": true,
       "covariance_dimension": 6,
-      "covariance_epoch_jd": "2458551.5",
+      "covariance_epoch_jd": "2458554.5",
       "last_refresh_error": null,
       "orbit_invariant_status": "PASS",
       "raw_path": "data/jpl/neighbours/sbdb/latest/mithra.json",
       "refresh_status": "CAPTURED_CURRENT",
       "requested_name": "Mithra",
-      "sha256": "4e65790177857d5301ca9b466ceda8ede71126ede4c63667f36452a3bbffdc2f",
+      "sha256": "2db35a7c90f710e2b746b42d1ed7bcb7c314d23f84c766ada09cccadf50e37e3",
       "signature_version": "1.3",
       "source_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=Mithra&phys-par=1&ca-data=1&ca-time=both&ca-tunc=both&ca-unc=1&cov=mat&full-prec=1",
       "status": "captured"
@@ -160,16 +160,16 @@
       "status": "captured"
     },
     "pan": {
-      "captured_at": "2026-12-30T11:58:32+00:00",
+      "captured_at": "2027-01-02T11:35:17+00:00",
       "covariance_available": true,
       "covariance_dimension": 6,
-      "covariance_epoch_jd": "2458236.5",
+      "covariance_epoch_jd": "2458251.5",
       "last_refresh_error": null,
       "orbit_invariant_status": "PASS",
       "raw_path": "data/jpl/neighbours/sbdb/latest/pan.json",
       "refresh_status": "CAPTURED_CURRENT",
       "requested_name": "Pan",
-      "sha256": "6bf1e2f43f62776ab90aaf5ea3de53fdba43db935b4df5f76b4a8a85298ecf77",
+      "sha256": "8b19e18b9985097b0dab1b2d2dfeeb69f731308e8d57e02a1103d4c97c80f7c0",
       "signature_version": "1.3",
       "source_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=Pan&phys-par=1&ca-data=1&ca-time=both&ca-tunc=both&ca-unc=1&cov=mat&full-prec=1",
       "status": "captured"
@@ -220,16 +220,16 @@
       "status": "captured"
     },
     "vinciguerra": {
-      "captured_at": "2026-12-30T11:58:30+00:00",
+      "captured_at": "2027-01-02T11:35:15+00:00",
       "covariance_available": true,
       "covariance_dimension": 6,
-      "covariance_epoch_jd": "2458653.5",
+      "covariance_epoch_jd": "2458662.5",
       "last_refresh_error": null,
       "orbit_invariant_status": "PASS",
       "raw_path": "data/jpl/neighbours/sbdb/latest/vinciguerra.json",
       "refresh_status": "CAPTURED_CURRENT",
       "requested_name": "Vinciguerra",
-      "sha256": "ae2370ba8c1c1e12010943ac0bf4f1622fc0bc0d80449a65ee76046c0a810c1a",
+      "sha256": "42b0867a82e325e025aa62e0184f0b522ba52c83feaf82ee228d41593c952b72",
       "signature_version": "1.3",
       "source_url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=Vinciguerra&phys-par=1&ca-data=1&ca-time=both&ca-tunc=both&ca-unc=1&cov=mat&full-prec=1",
       "status": "captured"
